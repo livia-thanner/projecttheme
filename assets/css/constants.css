@@ -1,0 +1,16 @@
+/*
+ * Constants
+ *
+ * Keep colors and reusable theme values here.
+ */
+:root {
+  --theme-color-primary: #DFFFFFE;
+  --theme-color-secondary: #DCDBE0;
+  --theme-color-tertiary: #101110;
+  --theme-color-body: #DFE597;
+  --theme-transition: all 0.3s ease-in-out;
+
+  --theme-fontbody: 'Noto Sans', sans-serif;
+  --theme-fontheading: 'Pixeloid Sans', serif;
+
+}
