@@ -2,18 +2,29 @@
   </div><!-- #content -->
 
   <footer id="colophon" class="site-footer">
-    <div class="footer-content container-lg">
-      <div class="footer-logo">
-        <?php
-        $logo_path = get_template_directory() . '/assets/images/logo.svg';
-        if ( file_exists( $logo_path ) ) :
-          ?>
-          <img src="<?php echo esc_url( get_template_directory_uri() . '/assets/images/logo.svg' ); ?>" alt="<?php esc_attr_e( 'Logo', 'textdomaintomodify' ); ?>">
-        <?php endif; ?>
-      </div>
-      <?php wp_nav_menu( array( 'theme_location' => 'menu-footer', 'menu_id' => 'menu-footer' ) ); ?>
-      <div class="footer-text">
-        <p> &copy; Tanja Kobler</p>
+    <?php
+    $tagline       = 'Musik an der Drau. Ehrenamtlich. Für alle.';
+    $contact_email = 'office@drauton.at';
+    $booking_email = 'booking@drauton.at';
+
+    if ( function_exists('have_rows') && have_rows('page_modules') ) :
+      while ( have_rows('page_modules') ) : the_row();
+        if ( get_row_layout() === 'footer' ) :
+          $tagline       = get_sub_field('footer_tagline') ?: $tagline;
+          $contact_email = sanitize_email(get_sub_field('footer_contact_email')) ?: $contact_email;
+          $booking_email = sanitize_email(get_sub_field('footer_booking_email')) ?: $booking_email;
+          break;
+        endif;
+      endwhile;
+    endif;
+    ?>
+    <div class="footer-content footer-design">
+      <div class="footer-design-rail" aria-hidden="true"></div>
+      <div class="footer-design-meta">
+        <p class="footer-design-tagline"><?php echo esc_html($tagline); ?></p>
+        <a href="<?php echo esc_url('mailto:' . $contact_email); ?>"><?php echo esc_html(strtoupper($contact_email)); ?></a>
+        <a href="<?php echo esc_url('mailto:' . $booking_email); ?>"><?php echo esc_html(strtoupper($booking_email)); ?></a>
+        <a href="<?php echo esc_url(home_url('/impressum/')); ?>"><?php esc_html_e('IMPRESSUM', 'textdomaintomodify'); ?></a>
       </div>
     </div>
   </footer><!-- #colophon -->

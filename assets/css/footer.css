@@ -4,24 +4,71 @@
 footer {
   background-color: var(--theme-color-body);
   display: flex;
-  color: #ffffff;
+  color: var(--theme-color-tertiary);
 }
 
 footer .footer-content {
   display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 4rem 0 4rem;
-  flex-direction: column;
-  gap: 2rem;
+  width: 100%;
 }
 
-@media (min-width: 767px) {
-  footer .footer-content{
-    flex-direction: row;
-    padding: 4rem 0 6rem;
-    gap: 0;
-  }
+.footer-design {
+  display: grid;
+  grid-template-columns: 148px minmax(0, 1fr);
+  height: 213px;
+  background:
+    linear-gradient(
+      90deg,
+      var(--theme-color-tertiary) 0,
+      var(--theme-color-tertiary) 148px,
+      var(--theme-color-body) 148px,
+      var(--theme-color-body) 100%
+    );
+  box-shadow: 0 44px 0 var(--theme-color-tertiary);
+  margin-bottom: 44px;
+}
+
+.footer-design-rail {
+  width: 148px;
+  height: 213px;
+  align-self: stretch;
+  background: var(--theme-color-tertiary);
+}
+
+.footer-design-meta {
+  display: flex;
+  height: 213px;
+  flex: 1 0 0;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 18px;
+  padding: 0 7.5%;
+  padding-bottom: 30px;
+  text-align: center;
+  color: var(--theme-color-tertiary);
+  font-family: var(--theme-fontbody);
+  font-size: 0.68rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.footer-design-tagline,
+.footer-design-meta p {
+  display: flex;
+  align-items: flex-end;
+  min-height: 32px;
+  margin: 0;
+  flex: 1 0 0;
+}
+
+.footer-design-meta a {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  min-height: 32px;
+  overflow-wrap: anywhere;
+  flex: 1 0 0;
 }
 
 .footer-logo img {
@@ -272,6 +319,27 @@ footer .footer-content {
 }
 
 @media (max-width: 767px) {
+  .footer-design {
+    grid-template-columns: 148px minmax(0, 1fr);
+    height: 213px;
+    box-shadow: 0 32px 0 var(--theme-color-tertiary);
+    margin-bottom: 32px;
+  }
+
+  .footer-design-meta {
+    flex-wrap: wrap;
+    align-content: flex-end;
+    align-items: flex-end;
+    height: 213px;
+    gap: 12px 16px;
+    padding: 24px 7%;
+    font-size: 0.58rem;
+  }
+
+  .footer-design-tagline {
+    grid-column: 1 / -1;
+  }
+
   .homepage-footer-social {
     grid-template-columns: 72% 28%;
     min-height: 190px;
