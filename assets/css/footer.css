@@ -27,3 +27,122 @@ footer .footer-content {
 .footer-logo img {
   filter: brightness(0) invert(1);
 }
+
+.footer-module {
+  color: var(--theme-color-tertiary);
+}
+
+.footer-module-social {
+  padding: 1.5rem 0 3rem;
+}
+
+.footer-module-social-intro,
+.footer-module-social-title,
+.footer-module-thanks-text,
+.footer-module-thanks-closing,
+.footer-module-tagline {
+  margin: 0;
+}
+
+.footer-module-social-intro {
+  font-size: 0.875rem;
+}
+
+.footer-module-social-title {
+  font-family: var(--theme-fontheading);
+  font-size: 1.5rem;
+  line-height: 1.1;
+}
+
+.footer-module-social-links {
+  display: flex;
+  gap: 1.25rem;
+  margin-top: 1.25rem;
+}
+
+.footer-module-social-links a,
+.footer-module-social-links span {
+  display: inline-flex;
+  width: 1.75rem;
+  height: 1.75rem;
+}
+
+.footer-module-social-links svg {
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+}
+
+.footer-module-social-facebook {
+  fill: currentColor;
+  stroke: none;
+}
+
+.footer-module-social-icon-dot {
+  fill: currentColor;
+  stroke: none;
+}
+
+.footer-module-thanks {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  background-color: var(--theme-color-tertiary);
+}
+
+.footer-module-thanks-content {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 2rem 1.5rem;
+  background-color: var(--theme-color-body);
+}
+
+.footer-module-thanks-title {
+  margin: 0;
+  font-family: var(--theme-fontheading);
+  font-size: clamp(2.5rem, 9vw, 6rem);
+  line-height: 1;
+  overflow-wrap: anywhere;
+}
+
+.footer-module-thanks-text,
+.footer-module-thanks-closing {
+  max-width: 42rem;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.footer-module-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  margin-top: 2rem;
+  font-size: 0.75rem;
+}
+
+.footer-module-meta a {
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 768px) {
+  .footer-module-social {
+    padding: 2rem 0 4rem;
+  }
+
+  .footer-module-thanks {
+    grid-template-columns: 4rem minmax(0, 1fr);
+  }
+
+  .footer-module-thanks-content {
+    min-height: 24rem;
+    padding: 3rem 3rem 2rem;
+  }
+
+  .footer-module-meta {
+    margin-top: auto;
+  }
+}
