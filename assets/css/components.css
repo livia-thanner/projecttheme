@@ -127,6 +127,29 @@ color:black;
   }
 }
 
+/*** Section 4 social media ***/
+
+.section_4 {
+  padding-inline: clamp(1.25rem, 3vw, 3rem);
+  color: var(--theme-color-tertiary);
+}
+
+.section_4 .footer-module-social {
+  padding: 0;
+}
+
+.section_4 .footer-module-social-intro {
+  font-family: var(--theme-fontbody);
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.section_4 .footer-module-social-title {
+  font-family: var(--theme-fontheading);
+  font-size: 36px;
+  font-weight: 800;
+}
+
 /*** Headerbild ***/
 
 .headerbild {
