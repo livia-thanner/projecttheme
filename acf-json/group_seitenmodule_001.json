@@ -1570,35 +1570,14 @@
                     "acfe_flexible_settings_size": false,
                     "acfe_flexible_modal_edit_size": false
                 },
-                "layout_section_1": {
-                    "key": "layout_section_1",
+                "layout_section_1_recreated": {
+                    "key": "layout_section_1_recreated",
                     "name": "section_1",
-                    "label": "Section 1",
+                    "label": "Section1",
                     "display": "block",
                     "sub_fields": [
                         {
-                            "key": "field_section_1_eyebrow",
-                            "label": "Eyebrow",
-                            "name": "eyebrow",
-                            "aria-label": "",
-                            "type": "text",
-                            "instructions": "",
-                            "required": 0,
-                            "conditional_logic": 0,
-                            "wrapper": {
-                                "width": "",
-                                "class": "",
-                                "id": ""
-                            },
-                            "default_value": "",
-                            "maxlength": "",
-                            "allow_in_bindings": 0,
-                            "placeholder": "",
-                            "prepend": "",
-                            "append": ""
-                        },
-                        {
-                            "key": "field_section_1_headline",
+                            "key": "field_section_1_recreated_headline",
                             "label": "Headline",
                             "name": "headline",
                             "aria-label": "",
@@ -1611,7 +1590,7 @@
                                 "class": "",
                                 "id": ""
                             },
-                            "default_value": "",
+                            "default_value": "Wir sind",
                             "maxlength": "",
                             "allow_in_bindings": 0,
                             "placeholder": "",
@@ -1619,97 +1598,46 @@
                             "append": ""
                         },
                         {
-                            "key": "field_section_1_text",
-                            "label": "Text",
-                            "name": "text",
+                            "key": "field_section_1_recreated_brand_prefix",
+                            "label": "Brand prefix",
+                            "name": "brand_prefix",
                             "aria-label": "",
-                            "type": "wysiwyg",
+                            "type": "text",
                             "instructions": "",
-                            "required": 0,
+                            "required": 1,
                             "conditional_logic": 0,
                             "wrapper": {
                                 "width": "",
                                 "class": "",
                                 "id": ""
                             },
-                            "default_value": "",
+                            "default_value": "DRAU",
+                            "maxlength": "",
                             "allow_in_bindings": 0,
-                            "tabs": "all",
-                            "toolbar": "full",
-                            "media_upload": 1,
-                            "delay": 0
-                        },
-                        {
-                            "key": "field_section_1_image",
-                            "label": "Image",
-                            "name": "image",
-                            "aria-label": "",
-                            "type": "image",
-                            "instructions": "",
-                            "required": 0,
-                            "conditional_logic": 0,
-                            "wrapper": {
-                                "width": "",
-                                "class": "",
-                                "id": ""
-                            },
-                            "uploader": "",
-                            "return_format": "id",
-                            "library": "all",
-                            "acfe_thumbnail": 0,
-                            "min_width": "",
-                            "min_height": "",
-                            "min_size": "",
-                            "max_width": "",
-                            "max_height": "",
-                            "max_size": "",
-                            "mime_types": "",
-                            "allow_in_bindings": 0,
-                            "preview_size": "medium"
-                        },
-                        {
-                            "key": "field_section_1_cta",
-                            "label": "CTA",
-                            "name": "cta",
-                            "aria-label": "",
-                            "type": "link",
-                            "instructions": "",
-                            "required": 0,
-                            "conditional_logic": 0,
-                            "wrapper": {
-                                "width": "",
-                                "class": "",
-                                "id": ""
-                            },
-                            "return_format": "array",
-                            "allow_in_bindings": 0
-                        },
-                        {
-                            "key": "field_section_1_image_position",
-                            "label": "Image position",
-                            "name": "image_position",
-                            "aria-label": "",
-                            "type": "select",
-                            "instructions": "",
-                            "required": 0,
-                            "conditional_logic": 0,
-                            "wrapper": {
-                                "width": "",
-                                "class": "",
-                                "id": ""
-                            },
-                            "choices": {
-                                "right": "Right",
-                                "left": "Left"
-                            },
-                            "default_value": "right",
-                            "return_format": "value",
-                            "multiple": 0,
-                            "allow_null": 0,
-                            "ui": 1,
-                            "ajax": 0,
                             "placeholder": "",
-                            "allow_in_bindings": 0
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_section_1_recreated_brand_suffix",
+                            "label": "Brand suffix",
+                            "name": "brand_suffix",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 1,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "TON.",
+                            "maxlength": "",
+                            "allow_in_bindings": 0,
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
                         }
                     ],
                     "min": "",
@@ -2074,5 +2002,5 @@
             "json"
         ]
     },
-    "modified": 1796833086
+    "modified": 1796834659
 }

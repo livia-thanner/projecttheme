@@ -15,7 +15,7 @@ while (have_rows('page_modules')) : the_row();
   // Section-Optionen 
   $opts = [
     'name'       => $layout,
-    'container'  => in_array($layout, ['headerbild', 'section_2'], true) ? 'none' : (get_sub_field('container') ?: 'container-lg'),
+    'container'  => in_array($layout, ['headerbild', 'section_1', 'section_2'], true) ? 'none' : (get_sub_field('container') ?: 'container-lg'),
     'padding_y'  => in_array($layout, ['headerbild', 'section_2'], true) ? 'py-0' : (get_sub_field('padding_y') ?: 'py-5'),
     'bg'         => get_sub_field('background') ?: 'none',
     'id'         => get_sub_field('id-anchor') ?: '',
