@@ -39,10 +39,10 @@
   #site-navigation .main-menu-container {
     position: fixed;
     z-index: 900;
-    top: 96px;
+    top: 140px;
     left: 0;
     width: 100%;
-    height: calc(100vh - 96px);
+    height: calc(100vh - 140px);
     overflow: hidden;
     visibility: hidden;
     opacity: 0;

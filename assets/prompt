@@ -1,0 +1,18 @@
+Implement this design from Figma. https://www.figma.com/design/hCesTf4oslnFz2OZaUvyLa/DRAUTON---Simple-Design-System_FINAL?node-id=11501-1541&t=7HLFX7VSvSpAKyna-4
+ bzw https://www.figma.com/design/hCesTf4oslnFz2OZaUvyLa/DRAUTON---Simple-Design-System_FINAL?node-id=11501-1552&t=7HLFX7VSvSpAKyna-4
+
+Add the new component called „Section 1“: in 
+render-page-modules.php as new case. Also make the new php 
+file for it. Add the nessecary fields in the acf json file (+ update 
+the timestamp so it can sync in wordpress). dont implement a new 
+font for it - fall back to the already existing fonts.
+
+https://www.figma.com/design/hCesTf4oslnFz2OZaUvyLa/DRAUTON---Simple-Design-System_FINAL?node-id=11501-1466&t=7HLFX7VSvSpAKyna-4
+
+Implement this design from Figma. https://www.figma.com/design/hCesTf4oslnFz2OZaUvyLa/DRAUTON---Simple-Design-System_FINAL?node-id=11501-1466&t=7HLFX7VSvSpAKyna-4 
+
+Add the new component called "HEADER": in 
+render-page-modules.php as new case. Also make the new php 
+file for it. Add the nessecary fields in the acf json file (+ update 
+the timestamp so it can sync in wordpress). dont implement a new 
+font for it - fall back to the already existing fonts. But actually dont make a new component but make it the actual header of the page so use the existing php. and css file for the header.
