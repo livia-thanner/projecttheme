@@ -47,15 +47,15 @@
   font-family: 'Pixeloid Sans';
   font-style: normal;
   font-weight: 400;
-  src: url('../assets/fonts/PixeloidSans.ttf') format('woff2');
+  src: url('../fonts/PixeloidSans.ttf') format('truetype');
 }
 
 @font-face {
   font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
   font-family: 'Pixeloid Sans';
-  font-style: bold;
+  font-style: normal;
   font-weight: 800;
-  src: url('../assets/fonts/PixeloidSans-Bold.ttf') format('woff2'); 
+  src: url('../fonts/PixeloidSans-Bold.ttf') format('truetype');
 }
 
 html,

@@ -15,8 +15,8 @@ while (have_rows('page_modules')) : the_row();
   // Section-Optionen 
   $opts = [
     'name'       => $layout,
-    'container'  => $layout === 'headerbild' ? 'none' : (get_sub_field('container') ?: 'container-lg'),
-    'padding_y'  => $layout === 'headerbild' ? 'py-0' : (get_sub_field('padding_y') ?: 'py-5'),
+    'container'  => in_array($layout, ['headerbild', 'section_2'], true) ? 'none' : (get_sub_field('container') ?: 'container-lg'),
+    'padding_y'  => in_array($layout, ['headerbild', 'section_2'], true) ? 'py-0' : (get_sub_field('padding_y') ?: 'py-5'),
     'bg'         => get_sub_field('background') ?: 'none',
     'id'         => get_sub_field('id-anchor') ?: '',
     'show_on'    => get_sub_field('show-on') ?: 'everywhere',
@@ -35,6 +35,9 @@ while (have_rows('page_modules')) : the_row();
   }
 
   switch (get_row_layout()) {
+    case 'section_2':
+      get_template_part('template-parts/flex/layout', 'section-2'); break;
+
     case 'headerbild':
       get_template_part('template-parts/flex/layout', 'headerbild'); break;
 
