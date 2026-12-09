@@ -1,4 +1,5 @@
 import './menu.js';
+import './section-3.js';
 
 class General {
 	constructor() {

@@ -55,3 +55,23 @@ render-page-modules.php as new case. Also make the new php
 file for it. Add the nessecary fields in the acf json file (+ update 
 the timestamp so it can sync in wordpress). dont implement a new 
 font for it - fall back to the already existing fonts.
+
+https://www.figma.com/design/hCesTf4oslnFz2OZaUvyLa/DRAUTON---Simple-Design-System_FINAL?node-id=11501-1562&t=7HLFX7VSvSpAKyna-4
+Add the new component called "Section3": in 
+render-page-modules.php as new case. Also make the new php 
+file for it. Add the nessecary fields in the acf json file (+ update 
+the timestamp so it can sync in wordpress). dont implement a new 
+font for it - fall back to the already existing fonts. It is an image gallery designed as a modern, minimalist image carousel.
+Layout and Design:
+Images are arranged horizontally, side by side.
+One image should be fully visible within the viewing area.
+A portion of the subsequent image should be visible at the right edge (a "peek" effect). This provides a visual cue that additional images are available.
+All images must have a consistent aspect ratio (crop) and a uniform height.
+There should be uniform spacing between the images.
+
+Interaction:
+The image gallery must be horizontally scrollable.
+On desktop, users should be able to navigate through the images using a trackpad, a horizontal mouse-wheel scroll, or by clicking and dragging.
+On mobile devices, scrolling should be intuitive via touch-based swiping.
+Scrolling must be smooth.
+Images should snap into place logically as the user scrolls (using CSS scroll-snap). Vertical scrolling must not occur within the gallery area.
