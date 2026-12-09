@@ -3,7 +3,7 @@ $image_id = get_sub_field('image');
 $headline = get_sub_field('headline');
 $text     = get_sub_field('text');
 ?>
-<div class="headerbild">
+<div class="headerbild__canvas">
   <?php if ($image_id): ?>
     <?php
     echo wp_get_attachment_image($image_id, 'full', false, [

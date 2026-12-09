@@ -9,6 +9,7 @@
   --theme-color-tertiary: #101110;
   --theme-color-body: #DFE597;
   --theme-transition: all 0.3s ease-in-out;
+  --theme-brand-rail-width: clamp(44px, 10vw, 11rem);
 
   --theme-fontbody: 'Noto Sans', sans-serif;
   --theme-fontheading: 'Pixeloid Sans', serif;

@@ -19,7 +19,7 @@ header {
 .site-branding {
   position: relative;
   align-self: stretch;
-  flex: 0 0 clamp(44px, 10%, 70px);
+  flex: 0 0 var(--theme-brand-rail-width);
   min-height: inherit;
   background-color: var(--theme-color-tertiary);
 }
@@ -48,7 +48,7 @@ header {
     display: flex;
     align-items: center;
     align-self: stretch;
-    flex: 0 0 10%;
+    flex: 0 0 var(--theme-brand-rail-width);
     min-height: 120px;
     box-sizing: border-box;
     background-color: var(--theme-color-tertiary);

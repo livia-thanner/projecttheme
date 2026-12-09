@@ -12,7 +12,23 @@
 }
 
 #content {
+  --body-rail-width: clamp(2rem, 10vw, 8.5rem);
   min-height: 100vh;
+  padding-right: var(--body-rail-width);
+  position: relative;
+  isolation: isolate;
+}
+
+#content::after {
+  position: absolute;
+  z-index: 9999;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: var(--body-rail-width);
+  background-color: var(--theme-color-tertiary);
+  content: "";
+  pointer-events: none;
 }
 body {
   background-color: var( --theme-color-primary);
