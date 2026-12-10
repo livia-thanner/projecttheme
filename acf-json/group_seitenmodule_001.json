@@ -2049,6 +2049,204 @@
                     "acfe_flexible_settings_size": false,
                     "acfe_flexible_modal_edit_size": false
                 },
+                "layout_setlist": {
+                    "key": "layout_setlist",
+                    "name": "setlist",
+                    "label": "Setlist",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_setlist_bands_title",
+                            "label": "Bands – Überschrift",
+                            "name": "bands_title",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 1,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "Bands",
+                            "maxlength": "",
+                            "allow_in_bindings": 0,
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_setlist_bands_schedule",
+                            "label": "Bands – Auftrittszeiten",
+                            "name": "bands_schedule",
+                            "aria-label": "",
+                            "type": "repeater",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "layout": "row",
+                            "min": 0,
+                            "max": 0,
+                            "rows_per_page": 20,
+                            "button_label": "Band hinzufügen",
+                            "collapsed": "",
+                            "sub_fields": [
+                                {
+                                    "key": "field_setlist_band_time",
+                                    "label": "Uhrzeit",
+                                    "name": "time",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 1,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "allow_in_bindings": 0,
+                                    "placeholder": "15:30",
+                                    "prepend": "",
+                                    "append": "",
+                                    "parent_repeater": "field_setlist_bands_schedule"
+                                },
+                                {
+                                    "key": "field_setlist_band_artist",
+                                    "label": "Band",
+                                    "name": "artist",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 1,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "allow_in_bindings": 0,
+                                    "placeholder": "Bandname",
+                                    "prepend": "",
+                                    "append": "",
+                                    "parent_repeater": "field_setlist_bands_schedule"
+                                }
+                            ],
+                            "acfe_repeater_stylised_button": 0
+                        },
+                        {
+                            "key": "field_setlist_dj_title",
+                            "label": "DJ – Überschrift",
+                            "name": "dj_title",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 1,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "DJ - Set",
+                            "maxlength": "",
+                            "allow_in_bindings": 0,
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_setlist_dj_schedule",
+                            "label": "DJ – Auftrittszeiten",
+                            "name": "dj_schedule",
+                            "aria-label": "",
+                            "type": "repeater",
+                            "instructions": "",
+                            "required": false,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "layout": "row",
+                            "min": 0,
+                            "max": 0,
+                            "rows_per_page": 20,
+                            "button_label": "DJ hinzufügen",
+                            "collapsed": "",
+                            "sub_fields": [
+                                {
+                                    "key": "field_setlist_dj_time",
+                                    "label": "Uhrzeit",
+                                    "name": "time",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 1,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "allow_in_bindings": 0,
+                                    "placeholder": "23:00",
+                                    "prepend": "",
+                                    "append": "",
+                                    "parent_repeater": "field_setlist_dj_schedule"
+                                },
+                                {
+                                    "key": "field_setlist_dj_artist",
+                                    "label": "DJ",
+                                    "name": "artist",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 1,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "allow_in_bindings": 0,
+                                    "placeholder": "DJ-Name",
+                                    "prepend": "",
+                                    "append": "",
+                                    "parent_repeater": "field_setlist_dj_schedule"
+                                }
+                            ],
+                            "acfe_repeater_stylised_button": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_category": [
+                        "Inhaltsmodule"
+                    ],
+                    "acfe_flexible_render_template": false,
+                    "acfe_flexible_render_style": false,
+                    "acfe_flexible_render_script": false,
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_flexible_settings": false,
+                    "acfe_flexible_settings_size": false,
+                    "acfe_flexible_modal_edit_size": false
+                },
                 "layout_6afc445c06db1": {
                     "key": "layout_6afc445c06db1",
                     "name": "project_highlight",
@@ -2398,5 +2596,5 @@
             "json"
         ]
     },
-    "modified": 1796897797
+    "modified": 1796898719
 }
