@@ -2295,6 +2295,68 @@
                     "acfe_flexible_settings_size": false,
                     "acfe_flexible_modal_edit_size": false
                 },
+                "layout_kontaktanfrage": {
+                    "key": "layout_kontaktanfrage",
+                    "name": "kontaktanfrage",
+                    "label": "Kontaktanfrage",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_kontaktanfrage_message",
+                            "label": "Text",
+                            "name": "message",
+                            "aria-label": "",
+                            "type": "textarea",
+                            "instructions": "",
+                            "required": 1,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "Übrigens, falls du Lust hast 2027 als Künstler*in dabei zu sein, oder neue kreative Anregungen für das Festival hast, dann DRAU dich und schreib uns einfach an.",
+                            "maxlength": "",
+                            "rows": 3,
+                            "placeholder": "",
+                            "new_lines": "",
+                            "acfe_textarea_code": 0
+                        },
+                        {
+                            "key": "field_kontaktanfrage_button_label",
+                            "label": "Button-Text",
+                            "name": "button_label",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 1,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "Kontakt",
+                            "maxlength": "",
+                            "allow_in_bindings": 0,
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_category": [
+                        "Inhaltsmodule"
+                    ],
+                    "acfe_flexible_render_template": false,
+                    "acfe_flexible_render_style": false,
+                    "acfe_flexible_render_script": false,
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_flexible_settings": false,
+                    "acfe_flexible_settings_size": false,
+                    "acfe_flexible_modal_edit_size": false
+                },
                 "layout_6afc445c06db1": {
                     "key": "layout_6afc445c06db1",
                     "name": "project_highlight",
@@ -2644,5 +2706,5 @@
             "json"
         ]
     },
-    "modified": 1796899491
+    "modified": 1796911272
 }
