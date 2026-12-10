@@ -163,3 +163,15 @@ render-page-modules.php as new case. Also make the new php
 file for it. Add the nessecary fields in the acf json file (+ update 
 the timestamp so it can sync in wordpress). dont implement a new 
 font for it - fall back to the already existing fonts. The contact button should lead to the subpage Kontakt.
+
+
+
+https://www.figma.com/design/hCesTf4oslnFz2OZaUvyLa/DRAUTON---Simple-Design-System_FINAL?node-id=11501-1625&t=7HLFX7VSvSpAKyna-4
+
+Implement this design from Figma.
+https://www.figma.com/design/hCesTf4oslnFz2OZaUvyLa/DRAUTON---Simple-Design-System_FINAL?node-id=11501-1625&t=7HLFX7VSvSpAKyna-4
+Add the new component called "Illustration" into the subpage Musik in 
+render-page-modules.php as new case. Also make the new php 
+file for it. Add the nessecary fields in the acf json file (+ update 
+the timestamp so it can sync in wordpress). dont implement a new 
+font for it - fall back to the already existing fonts. 

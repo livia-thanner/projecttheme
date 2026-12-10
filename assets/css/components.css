@@ -633,3 +633,40 @@ color:black;
   outline: 2px solid currentColor;
   outline-offset: 3px;
 }
+
+/*** Illustration ***/
+
+.illustration {
+  background-color: #fff;
+}
+
+.illustration__content {
+  display: flex;
+  min-height: clamp(22rem, 33vw, 30rem);
+  align-items: center;
+  justify-content: flex-end;
+  box-sizing: border-box;
+  padding: clamp(1.5rem, 3.75vw, 3.5rem);
+}
+
+.illustration__image {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: min(100%, clamp(16rem, 30vw, 27rem));
+  max-height: clamp(18rem, 31vw, 27rem);
+  object-fit: contain;
+  object-position: center;
+}
+
+@media (max-width: 767px) {
+  .illustration__content {
+    min-height: 22rem;
+    justify-content: center;
+  }
+
+  .illustration__image {
+    max-width: min(100%, 22rem);
+    max-height: 18rem;
+  }
+}
