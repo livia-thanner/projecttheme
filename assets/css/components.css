@@ -449,3 +449,35 @@ color:black;
   font-family: 'Pixeloid Sans', var(--theme-fontheading), sans-serif;
   font-weight: 800;
 }
+
+/*** Musik ***/
+
+.musik {
+  background-color: #fff;
+}
+
+.musik__content {
+  display: flex;
+  min-height: clamp(17rem, 29vw, 26rem);
+  flex-direction: column;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: clamp(3.5rem, 8vw, 6.5rem) clamp(2rem, 5.8vw, 5.25rem) clamp(1.5rem, 3vw, 2.5rem);
+  color: var(--theme-color-tertiary);
+}
+
+.musik__headline {
+  margin: 0;
+  font-family: var(--theme-fontheading);
+  font-size: clamp(4rem, 12.5vw, 11rem);
+  font-weight: 800;
+  line-height: 0.9;
+}
+
+.musik__note {
+  margin: clamp(1rem, 2.2vw, 2rem) 0 0;
+  font-family: var(--theme-fontbody);
+  font-size: clamp(0.875rem, 1.35vw, 1.25rem);
+  font-weight: 700;
+  line-height: 1.3;
+}
