@@ -545,3 +545,40 @@ color:black;
     margin-top: 3rem;
   }
 }
+
+/*** Bilder Trio ***/
+
+.bilder_trio {
+  background-color: #fff;
+}
+
+.bilder-trio__gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 376px));
+  justify-content: start;
+  gap: clamp(1rem, 2.5vw, 2.25rem);
+  margin: 0;
+  padding: clamp(2rem, 3.75vw, 3.375rem) clamp(1.5rem, 2.5vw, 2.25rem);
+  list-style: none;
+}
+
+.bilder-trio__item {
+  min-width: 0;
+  aspect-ratio: 376 / 330;
+  overflow: hidden;
+}
+
+.bilder-trio__image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+@media (max-width: 767px) {
+  .bilder-trio__gallery {
+    grid-template-columns: minmax(0, 376px);
+    justify-content: center;
+  }
+}

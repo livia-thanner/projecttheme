@@ -15,8 +15,8 @@ while (have_rows('page_modules')) : the_row();
   // Section-Optionen 
   $opts = [
     'name'       => $layout,
-    'container'  => in_array($layout, ['headerbild', 'section_1', 'musik', 'setlist', 'section_2', 'section_3', 'section_4', 'danksagung', 'sliding_text'], true) ? 'none' : (get_sub_field('container') ?: 'container-lg'),
-    'padding_y'  => in_array($layout, ['headerbild', 'musik', 'setlist', 'section_2', 'danksagung', 'sliding_text'], true) ? 'py-0' : (get_sub_field('padding_y') ?: 'py-5'),
+    'container'  => in_array($layout, ['headerbild', 'section_1', 'musik', 'setlist', 'bilder_trio', 'section_2', 'section_3', 'section_4', 'danksagung', 'sliding_text'], true) ? 'none' : (get_sub_field('container') ?: 'container-lg'),
+    'padding_y'  => in_array($layout, ['headerbild', 'musik', 'setlist', 'bilder_trio', 'section_2', 'danksagung', 'sliding_text'], true) ? 'py-0' : (get_sub_field('padding_y') ?: 'py-5'),
     'bg'         => get_sub_field('background') ?: 'none',
     'id'         => get_sub_field('id-anchor') ?: '',
     'show_on'    => get_sub_field('show-on') ?: 'everywhere',
@@ -109,6 +109,9 @@ while (have_rows('page_modules')) : the_row();
 
     case 'setlist':
       get_template_part('template-parts/flex/layout', 'setlist'); break;
+
+    case 'bilder_trio':
+      get_template_part('template-parts/flex/layout', 'bilder-trio'); break;
 
   break;
   }

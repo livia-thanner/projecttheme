@@ -2247,6 +2247,54 @@
                     "acfe_flexible_settings_size": false,
                     "acfe_flexible_modal_edit_size": false
                 },
+                "layout_bilder_trio": {
+                    "key": "layout_bilder_trio",
+                    "name": "bilder_trio",
+                    "label": "Bilder Trio",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_bilder_trio_images",
+                            "label": "Bilder",
+                            "name": "images",
+                            "aria-label": "",
+                            "type": "gallery",
+                            "instructions": "Genau drei Bilder auswählen. Sie werden einheitlich zugeschnitten und nicht verzerrt.",
+                            "required": 1,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "return_format": "id",
+                            "preview_size": "thumbnail",
+                            "insert": "append",
+                            "library": "all",
+                            "min": 3,
+                            "max": 3,
+                            "min_width": 0,
+                            "min_height": 0,
+                            "min_size": 0,
+                            "max_width": 0,
+                            "max_height": 0,
+                            "max_size": 0,
+                            "mime_types": ""
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_category": [
+                        "Bild"
+                    ],
+                    "acfe_flexible_render_template": false,
+                    "acfe_flexible_render_style": false,
+                    "acfe_flexible_render_script": false,
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_flexible_settings": false,
+                    "acfe_flexible_settings_size": false,
+                    "acfe_flexible_modal_edit_size": false
+                },
                 "layout_6afc445c06db1": {
                     "key": "layout_6afc445c06db1",
                     "name": "project_highlight",
@@ -2596,5 +2644,5 @@
             "json"
         ]
     },
-    "modified": 1796898719
+    "modified": 1796899491
 }
