@@ -150,6 +150,66 @@ color:black;
   font-weight: 800;
 }
 
+/*** Danksagung ***/
+
+.danksagung {
+  position: relative;
+  display: grid;
+  grid-template-columns: var(--theme-brand-rail-width) minmax(0, 1fr);
+  min-height: clamp(13.75rem, 32vw, 30rem);
+  background-color: var(--theme-color-body);
+  color: var(--theme-color-tertiary);
+}
+
+.danksagung::before {
+  grid-column: 1;
+  grid-row: 1;
+  background-color: var(--theme-color-tertiary);
+  content: "";
+}
+
+.danksagung::after {
+  position: absolute;
+  z-index: 10000;
+  inset: 0 calc(0px - var(--body-rail-width)) 0 auto;
+  width: var(--body-rail-width);
+  background-color: var(--theme-color-body);
+  content: "";
+  pointer-events: none;
+}
+
+.danksagung__content {
+  display: flex;
+  grid-column: 2;
+  grid-row: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: clamp(1.5rem, 4vw, 3rem);
+}
+
+.danksagung__headline {
+  margin: 0 0 clamp(0.5rem, 1.2vw, 1rem);
+  font-family: var(--theme-fontheading);
+  font-size: clamp(3.5rem, 12.5vw, 8rem);
+  font-weight: 800;
+  line-height: 0.85;
+}
+
+.danksagung__message,
+.danksagung__closing {
+  max-width: clamp(12rem, 30vw, 20rem);
+  margin: 0;
+  font-family: var(--theme-fontbody);
+  font-size: clamp(0.625rem, 1vw, 0.875rem);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.danksagung__closing {
+  margin-top: clamp(1.5rem, 3vw, 2rem);
+}
+
 /*** Headerbild ***/
 
 .headerbild {
