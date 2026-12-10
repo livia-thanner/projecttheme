@@ -44,4 +44,8 @@
     </nav><!-- #site-navigation -->
   </header><!-- #masthead -->
 
+  <?php if (is_page() && !is_front_page()) : ?>
+    <div class="subpage-banner" aria-hidden="true"></div>
+  <?php endif; ?>
+
   <div id="content" class="site-content">

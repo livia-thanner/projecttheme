@@ -16,6 +16,12 @@ header {
   padding: 0;
 }
 
+.subpage-banner {
+  width: 100%;
+  height: 169px;
+  background-color: var(--theme-color-tertiary);
+}
+
 .site-branding {
   position: relative;
   align-self: stretch;
@@ -62,6 +68,12 @@ header {
     min-height: 120px;
     box-sizing: border-box;
     padding-right: 3.5rem;
+  }
+}
+
+@media (max-width: 766px) {
+  .subpage-banner {
+    margin-top: 98px;
   }
 }
 
