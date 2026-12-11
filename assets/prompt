@@ -202,3 +202,30 @@ render-page-modules.php as new case. Also make the new php
 file for it. Add the nessecary fields in the acf json file (+ update 
 the timestamp so it can sync in wordpress). dont implement a new 
 font for it - fall back to the already existing fonts. 
+
+
+Implement this design from Figma.
+https://www.figma.com/design/hCesTf4oslnFz2OZaUvyLa/DRAUTON---Simple-Design-System_FINAL?node-id=11501-1486&t=7HLFX7VSvSpAKyna-4
+Add the new component called "Anreise" into the subpage Info in 
+render-page-modules.php as new case. Also make the new php 
+file for it. Add the nessecary fields in the acf json file (+ update 
+the timestamp so it can sync in wordpress). dont implement a new 
+font for it - fall back to the already existing fonts. 
+
+
+Implement this design from Figma.
+https://www.figma.com/design/hCesTf4oslnFz2OZaUvyLa/DRAUTON---Simple-Design-System_FINAL?node-id=11501-1496&t=7HLFX7VSvSpAKyna-4
+Add the new component called "Lageplan" into the subpage Info in 
+render-page-modules.php as new case. Also make the new php 
+file for it. Add the nessecary fields in the acf json file (+ update 
+the timestamp so it can sync in wordpress). dont implement a new 
+font for it - fall back to the already existing fonts. 
+
+
+Implement this design from Figma.
+https://www.figma.com/design/hCesTf4oslnFz2OZaUvyLa/DRAUTON---Simple-Design-System_FINAL?node-id=11501-1505&t=7HLFX7VSvSpAKyna-4
+Add the new component called "Barrierefreiheti" into the subpage Info in 
+render-page-modules.php as new case. Also make the new php 
+file for it. Add the nessecary fields in the acf json file (+ update 
+the timestamp so it can sync in wordpress). dont implement a new 
+font for it - fall back to the already existing fonts. 

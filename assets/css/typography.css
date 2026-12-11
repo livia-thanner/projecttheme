@@ -68,6 +68,8 @@ body {
 
 body {
   font-family: var(--theme-fontbody);
+  font-size: var(--theme-body-copy-size);
+  font-weight: 700;
 }
 
 h1 {
@@ -97,7 +99,7 @@ a:active {
 }
 
 .intro-text {
-  font-size: 1.6rem;
+  font-size: var(--theme-body-copy-size);
   line-height: 1.5;
   margin-bottom: 2rem;
 }

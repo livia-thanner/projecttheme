@@ -15,8 +15,8 @@ while (have_rows('page_modules')) : the_row();
   // Section-Optionen 
   $opts = [
     'name'       => $layout,
-    'container'  => in_array($layout, ['headerbild', 'section_1', 'musik', 'setlist', 'bilder_trio', 'kontaktanfrage', 'illustration', 'info', 'wer_sind_wir', 'camping', 'section_2', 'section_3', 'section_4', 'danksagung', 'sliding_text'], true) ? 'none' : (get_sub_field('container') ?: 'container-lg'),
-    'padding_y'  => in_array($layout, ['headerbild', 'musik', 'setlist', 'bilder_trio', 'kontaktanfrage', 'illustration', 'info', 'wer_sind_wir', 'camping', 'section_2', 'danksagung', 'sliding_text'], true) ? 'py-0' : (get_sub_field('padding_y') ?: 'py-5'),
+    'container'  => in_array($layout, ['headerbild', 'section_1', 'musik', 'setlist', 'bilder_trio', 'kontaktanfrage', 'illustration', 'info', 'wer_sind_wir', 'camping', 'anreise', 'lageplan', 'section_2', 'section_3', 'section_4', 'danksagung', 'sliding_text'], true) ? 'none' : (get_sub_field('container') ?: 'container-lg'),
+    'padding_y'  => in_array($layout, ['headerbild', 'musik', 'setlist', 'bilder_trio', 'kontaktanfrage', 'illustration', 'info', 'wer_sind_wir', 'camping', 'anreise', 'lageplan', 'section_2', 'danksagung', 'sliding_text'], true) ? 'py-0' : (get_sub_field('padding_y') ?: 'py-5'),
     'bg'         => get_sub_field('background') ?: 'none',
     'id'         => get_sub_field('id-anchor') ?: '',
     'show_on'    => get_sub_field('show-on') ?: 'everywhere',
@@ -127,6 +127,12 @@ while (have_rows('page_modules')) : the_row();
 
     case 'camping':
       get_template_part('template-parts/flex/layout', 'camping'); break;
+
+    case 'anreise':
+      get_template_part('template-parts/flex/layout', 'anreise'); break;
+
+    case 'lageplan':
+      get_template_part('template-parts/flex/layout', 'lageplan'); break;
 
   break;
   }
