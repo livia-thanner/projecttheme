@@ -12,7 +12,7 @@
 }
 
 #content {
-  --body-rail-width: clamp(2rem, 10vw, 8.5rem);
+  --body-rail-width: var(--theme-content-rail-width);
   min-height: 100vh;
   padding-right: var(--body-rail-width);
   position: relative;
