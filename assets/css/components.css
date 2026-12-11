@@ -505,6 +505,101 @@ color:black;
   line-height: 0.9;
 }
 
+/*** Wer sind wir ***/
+
+.wer-sind-wir {
+  background-color: #fff;
+  color: var(--theme-color-tertiary);
+}
+
+.wer-sind-wir__content {
+  box-sizing: border-box;
+  max-width: 44rem;
+  padding: clamp(1.5rem, 3.2vw, 3rem) clamp(1.5rem, 3.8vw, 3.5rem) clamp(2.5rem, 5vw, 4.5rem);
+}
+
+.wer-sind-wir__headline {
+  margin: 0 0 clamp(0.85rem, 2vw, 1.5rem);
+  font-family: var(--theme-fontheading);
+  font-size: clamp(1.75rem, 2.6vw, 2.5rem);
+  font-weight: 800;
+  line-height: 1;
+}
+
+.wer-sind-wir__description {
+  margin: 0;
+  font-family: var(--theme-fontbody);
+  font-size: clamp(0.875rem, 1.35vw, 1.25rem);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.wer-sind-wir__statement {
+  margin: clamp(1.25rem, 2.4vw, 2rem) 0 0;
+  font-family: var(--theme-fontheading);
+  font-size: clamp(1.6rem, 3vw, 2.5rem);
+  font-weight: 800;
+  line-height: 0.95;
+}
+
+/*** Camping ***/
+
+.camping {
+  background-color: #fff;
+  color: var(--theme-color-tertiary);
+}
+
+.camping__content {
+  display: grid;
+  min-height: clamp(15rem, 24vw, 22rem);
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  align-items: start;
+  gap: clamp(2rem, 4vw, 3.5rem);
+  box-sizing: border-box;
+  padding: clamp(1.5rem, 3.8vw, 3.5rem);
+}
+
+.camping__headline {
+  margin: 0;
+  font-family: var(--theme-fontheading);
+  font-size: clamp(1.5rem, 2.4vw, 2.5rem);
+  font-weight: 800;
+  line-height: 1;
+}
+
+.camping__details {
+  width: min(100%, 474px);
+}
+
+.camping__group + .camping__group {
+  margin-top: clamp(1rem, 1.8vw, 1.5rem);
+}
+
+.camping__description {
+  margin: 0;
+  font-family: var(--theme-fontbody);
+  font-size: clamp(0.875rem, 1.1vw, 1.125rem);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.camping__list {
+  margin: 0;
+  padding-left: 1.2em;
+  font-family: var(--theme-fontbody);
+  font-size: clamp(0.875rem, 1.1vw, 1.125rem);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+@media (max-width: 767px) {
+  .camping__content {
+    min-height: 0;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+}
+
 /*** Setlist ***/
 
 .setlist {
