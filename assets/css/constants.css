@@ -10,6 +10,8 @@
   --theme-color-body: #DFE597;
   --theme-transition: all 0.3s ease-in-out;
   --theme-brand-rail-width: clamp(44px, 10vw, 11rem);
+  --theme-header-height: 213px;
+  --theme-subpage-banner-height: 169px;
 
   --theme-fontbody: 'Noto Sans', sans-serif;
   --theme-fontheading: 'Pixeloid Sans', serif;
