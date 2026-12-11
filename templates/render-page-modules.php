@@ -15,8 +15,8 @@ while (have_rows('page_modules')) : the_row();
   // Section-Optionen 
   $opts = [
     'name'       => $layout,
-    'container'  => in_array($layout, ['headerbild', 'section_1', 'musik', 'setlist', 'bilder_trio', 'kontaktanfrage', 'illustration', 'info', 'wer_sind_wir', 'camping', 'anreise', 'lageplan', 'barrierefreiheit', 'platzfueller', 'section_2', 'section_3', 'section_4', 'danksagung', 'sliding_text', 'tickets'], true) ? 'none' : (get_sub_field('container') ?: 'container-lg'),
-    'padding_y'  => in_array($layout, ['headerbild', 'musik', 'setlist', 'bilder_trio', 'kontaktanfrage', 'illustration', 'info', 'wer_sind_wir', 'camping', 'anreise', 'lageplan', 'barrierefreiheit', 'platzfueller', 'section_2', 'danksagung', 'sliding_text', 'tickets'], true) ? 'py-0' : (get_sub_field('padding_y') ?: 'py-5'),
+    'container'  => in_array($layout, ['headerbild', 'section_1', 'musik', 'setlist', 'bilder_trio', 'kontaktanfrage', 'kontakt_uberschrift', 'adresse', 'sponsoren', 'illustration', 'info', 'wer_sind_wir', 'camping', 'anreise', 'lageplan', 'barrierefreiheit', 'platzfueller', 'section_2', 'section_3', 'section_4', 'danksagung', 'sliding_text', 'tickets'], true) ? 'none' : (get_sub_field('container') ?: 'container-lg'),
+    'padding_y'  => in_array($layout, ['headerbild', 'musik', 'setlist', 'bilder_trio', 'kontaktanfrage', 'kontakt_uberschrift', 'adresse', 'sponsoren', 'illustration', 'info', 'wer_sind_wir', 'camping', 'anreise', 'lageplan', 'barrierefreiheit', 'platzfueller', 'section_2', 'danksagung', 'sliding_text', 'tickets'], true) ? 'py-0' : (get_sub_field('padding_y') ?: 'py-5'),
     'bg'         => get_sub_field('background') ?: 'none',
     'id'         => get_sub_field('id-anchor') ?: '',
     'show_on'    => get_sub_field('show-on') ?: 'everywhere',
@@ -115,6 +115,15 @@ while (have_rows('page_modules')) : the_row();
 
     case 'kontaktanfrage':
       get_template_part('template-parts/flex/layout', 'kontaktanfrage'); break;
+
+    case 'kontakt_uberschrift':
+      get_template_part('template-parts/flex/layout', 'kontakt-uberschrift'); break;
+
+    case 'adresse':
+      get_template_part('template-parts/flex/layout', 'adresse'); break;
+
+    case 'sponsoren':
+      get_template_part('template-parts/flex/layout', 'sponsoren'); break;
 
     case 'illustration':
       get_template_part('template-parts/flex/layout', 'illustration'); break;
