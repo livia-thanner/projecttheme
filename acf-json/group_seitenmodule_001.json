@@ -2936,6 +2936,91 @@
                     "acfe_flexible_settings_size": false,
                     "acfe_flexible_modal_edit_size": false
                 },
+                "layout_barrierefreiheit": {
+                    "key": "layout_barrierefreiheit",
+                    "name": "barrierefreiheit",
+                    "label": "Barrierefreiheit",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_barrierefreiheit_headline",
+                            "label": "Headline",
+                            "name": "headline",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 1,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "Barrierefreiheit",
+                            "maxlength": "",
+                            "allow_in_bindings": 0,
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_barrierefreiheit_description_first",
+                            "label": "Beschreibung – Absatz 1",
+                            "name": "description_first",
+                            "aria-label": "",
+                            "type": "textarea",
+                            "instructions": "",
+                            "required": 1,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "Wir möchten unterschiedliche Barrieren mitdenken – sowohl körperliche als auch sensorische. Aufgrund der örtlichen Gegebenheiten ist vollständige Barrierefreiheit leider nicht möglich, aber wir bemühen uns, den Festivalbesuch so zugänglich wie möglich zu gestalten.",
+                            "maxlength": "",
+                            "allow_in_bindings": 0,
+                            "rows": 6,
+                            "placeholder": "",
+                            "new_lines": "",
+                            "acfe_textarea_code": 0
+                        },
+                        {
+                            "key": "field_barrierefreiheit_description_second",
+                            "label": "Beschreibung – Absatz 2",
+                            "name": "description_second",
+                            "aria-label": "",
+                            "type": "textarea",
+                            "instructions": "",
+                            "required": 1,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "Mit Ruhebereich, kostenlosem Gehörschutz und unserem Awareness-Team (an violetten Lanyards erkennbar) möchten wir dabei unterschiedliche Bedürfnisse berücksichtigen.",
+                            "maxlength": "",
+                            "allow_in_bindings": 0,
+                            "rows": 4,
+                            "placeholder": "",
+                            "new_lines": "",
+                            "acfe_textarea_code": 0
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_category": [
+                        "Inhaltsmodule"
+                    ],
+                    "acfe_flexible_render_template": false,
+                    "acfe_flexible_render_style": false,
+                    "acfe_flexible_render_script": false,
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_flexible_settings": false,
+                    "acfe_flexible_settings_size": false,
+                    "acfe_flexible_modal_edit_size": false
+                },
                 "layout_illustration": {
                     "key": "layout_illustration",
                     "name": "illustration",
@@ -3331,5 +3416,5 @@
             "json"
         ]
     },
-    "modified": 1796994770
+    "modified": 1797003522
 }

@@ -666,7 +666,8 @@ color:black;
   color: var(--theme-color-tertiary);
 }
 
-.lageplan__content {
+.lageplan__content,
+.barrierefreiheit__content {
   box-sizing: border-box;
   padding: clamp(1.5rem, 4.5vw, 3.5rem);
 }
@@ -679,7 +680,8 @@ color:black;
   line-height: 1;
 }
 
-.lageplan__layout {
+.lageplan__layout,
+.barrierefreiheit__content {
   display: grid;
   grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
   align-items: start;
@@ -694,8 +696,9 @@ color:black;
   object-fit: contain;
 }
 
-.lageplan__details {
-  max-width: 22rem;
+.lageplan__details,
+.barrierefreiheit__details {
+  width: min(100%, 473px);
   font-family: var(--theme-fontbody);
   font-size: var(--theme-body-copy-size);
   font-weight: 700;
@@ -738,10 +741,42 @@ color:black;
 }
 
 @media (max-width: 767px) {
-  .lageplan__layout {
+  .lageplan__layout,
+  .barrierefreiheit__content {
     grid-template-columns: minmax(0, 1fr);
     gap: 1.5rem;
   }
+
+  .barrierefreiheit__content {
+    min-height: 0;
+  }
+}
+
+/*** Barrierefreiheit ***/
+
+.barrierefreiheit {
+  background-color: #fff;
+  color: var(--theme-color-tertiary);
+}
+
+.barrierefreiheit__content {
+  min-height: clamp(16rem, 28vw, 22rem);
+}
+
+.barrierefreiheit__headline {
+  margin: 0;
+  font-family: var(--theme-fontheading);
+  font-size: clamp(1.5rem, 2.4vw, 2.5rem);
+  font-weight: 800;
+  line-height: 1;
+}
+
+.barrierefreiheit__paragraph {
+  margin: 0;
+}
+
+.barrierefreiheit__paragraph + .barrierefreiheit__paragraph {
+  margin-top: 1rem;
 }
 
 /*** Setlist ***/
