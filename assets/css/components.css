@@ -956,6 +956,46 @@ color:black;
   object-position: center;
 }
 
+.platzfueller {
+  padding: clamp(1.25rem, 2.7vw, 2rem) 0;
+  background-color: #fff;
+  color: var(--theme-color-tertiary);
+}
+
+.platzfueller__content {
+  display: grid;
+  min-height: clamp(11.5rem, 16vw, 14rem);
+  grid-template-columns: minmax(0, 1fr) clamp(8rem, 22vw, 11rem);
+  align-items: center;
+  gap: clamp(1rem, 3vw, 2rem);
+  box-sizing: border-box;
+  padding: clamp(1.5rem, 4vw, 2rem);
+  padding-left: clamp(1.5rem, 4.5vw, 3.5rem);
+  background-color: var(--theme-color-body);
+}
+
+.platzfueller__message {
+  width: min(100%, 936px);
+  margin: 0;
+  font-family: var(--theme-fontheading);
+  font-size: clamp(1.125rem, 2vw, 1.5rem);
+  font-weight: 800;
+  line-height: 1.15;
+}
+
+.platzfueller__illustration {
+  width: 100%;
+  aspect-ratio: 1;
+}
+
+.platzfueller__image,
+.platzfueller__image-placeholder {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
 @media (max-width: 767px) {
   .illustration__content {
     min-height: 22rem;
@@ -965,5 +1005,12 @@ color:black;
   .illustration__image {
     max-width: min(100%, 22rem);
     max-height: 18rem;
+  }
+
+  .platzfueller__content {
+    grid-template-columns: minmax(0, 1fr) clamp(6rem, 20vw, 8rem);
+    gap: 1rem;
+    padding: 1.25rem;
+    padding-left: clamp(1.5rem, 4.5vw, 3.5rem);
   }
 }
