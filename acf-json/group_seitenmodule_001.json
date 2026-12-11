@@ -3246,6 +3246,240 @@
                     "acfe_flexible_settings_size": false,
                     "acfe_flexible_modal_edit_size": false
                 },
+                "layout_tickets": {
+                    "key": "layout_tickets",
+                    "name": "tickets",
+                    "label": "Tickets",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_tickets_headline",
+                            "label": "Headline",
+                            "name": "headline",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 1,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "Tickets",
+                            "maxlength": "",
+                            "allow_in_bindings": 0,
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_tickets_overview_title",
+                            "label": "Ticketübersicht – Überschrift",
+                            "name": "overview_title",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 1,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "Ticket Overview",
+                            "maxlength": "",
+                            "allow_in_bindings": 0,
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_tickets_ticket_options",
+                            "label": "Tickets",
+                            "name": "ticket_options",
+                            "aria-label": "",
+                            "type": "repeater",
+                            "instructions": "Ticketkarten in der gewünschten Reihenfolge hinzufügen.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "layout": "row",
+                            "min": 0,
+                            "max": 0,
+                            "rows_per_page": 20,
+                            "button_label": "Ticket hinzufügen",
+                            "collapsed": "field_tickets_name",
+                            "sub_fields": [
+                                {
+                                    "key": "field_tickets_price",
+                                    "label": "Preis",
+                                    "name": "price",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 1,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "allow_in_bindings": 0,
+                                    "placeholder": "30.0€",
+                                    "prepend": "",
+                                    "append": "",
+                                    "parent_repeater": "field_tickets_ticket_options"
+                                },
+                                {
+                                    "key": "field_tickets_name",
+                                    "label": "Ticketname",
+                                    "name": "name",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 1,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "allow_in_bindings": 0,
+                                    "placeholder": "Daypass Adult",
+                                    "prepend": "",
+                                    "append": "",
+                                    "parent_repeater": "field_tickets_ticket_options"
+                                },
+                                {
+                                    "key": "field_tickets_details",
+                                    "label": "Zusatzinformation",
+                                    "name": "details",
+                                    "aria-label": "",
+                                    "type": "textarea",
+                                    "instructions": "Optional, zum Beispiel Alters- oder Ermäßigungsinformationen.",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "allow_in_bindings": 0,
+                                    "rows": 2,
+                                    "placeholder": "",
+                                    "new_lines": "",
+                                    "acfe_textarea_code": 0,
+                                    "parent_repeater": "field_tickets_ticket_options"
+                                }
+                            ],
+                            "acfe_repeater_stylised_button": 0
+                        },
+                        {
+                            "key": "field_tickets_purchase_title",
+                            "label": "Ticketkauf – Überschrift",
+                            "name": "purchase_title",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 1,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "Ticket Kauf",
+                            "maxlength": "",
+                            "allow_in_bindings": 0,
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_tickets_purchase_description",
+                            "label": "Ticketkauf – Beschreibung",
+                            "name": "purchase_description",
+                            "aria-label": "",
+                            "type": "textarea",
+                            "instructions": "",
+                            "required": 1,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "Der Kauf verläuft über die Ticket Plattform Love your artist. Klicke auf den Button, um auf die Website weitergeleitet zu werden.",
+                            "maxlength": "",
+                            "allow_in_bindings": 0,
+                            "rows": 4,
+                            "placeholder": "",
+                            "new_lines": "",
+                            "acfe_textarea_code": 0
+                        },
+                        {
+                            "key": "field_tickets_purchase_button_label",
+                            "label": "Ticketkauf – Button",
+                            "name": "purchase_button_label",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 1,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "Tickets kaufen",
+                            "maxlength": "",
+                            "allow_in_bindings": 0,
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_tickets_purchase_url",
+                            "label": "Ticketkauf – URL",
+                            "name": "purchase_url",
+                            "aria-label": "",
+                            "type": "url",
+                            "instructions": "URL zur Ticketplattform Love your artist eintragen. Ohne URL bleibt der Button deaktiviert.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "placeholder": "https://"
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_category": [
+                        "Inhaltsmodule"
+                    ],
+                    "acfe_flexible_render_template": false,
+                    "acfe_flexible_render_style": false,
+                    "acfe_flexible_render_script": false,
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_flexible_settings": false,
+                    "acfe_flexible_settings_size": false,
+                    "acfe_flexible_modal_edit_size": false
+                },
                 "layout_footer": {
                     "key": "layout_footer",
                     "name": "footer",
@@ -3484,5 +3718,5 @@
             "json"
         ]
     },
-    "modified": 1797004276
+    "modified": 1797012120
 }
