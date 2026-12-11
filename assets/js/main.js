@@ -1,5 +1,6 @@
 import './menu.js';
 import './section-3.js';
+import './cursor-follow.js';
 
 class General {
 	constructor() {

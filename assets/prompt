@@ -292,3 +292,16 @@ But actually dont make a new component but make it the actual footer of the page
 
 
 
+Ich möchte den normalen Mauszeiger auf meiner Website durch das beigefügte grafische Zeichen (PNG) ersetzen.
+Gewünschtes Verhalten:
+Das PNG soll anstelle des normalen Mauszeigers angezeigt werden.
+Der normale Mauszeiger soll auf der Website ausgeblendet werden.
+Mein grafisches Zeichen soll der Mausposition folgen.
+Die Bewegung soll flüssig und leicht verzögert sein (Smooth Follow / Easing).
+Das Zeichen soll immer korrekt an der tatsächlichen Cursorposition ausgerichtet sein.
+Die Größe des Zeichens soll sich proportional anpassen lassen.
+Das PNG hat einen transparenten Hintergrund.
+Auf Smartphones und Touch-Geräten soll der normale Cursor-Effekt nicht benötigt werden und das Zeichen ausgeblendet bleiben.
+Interaktive Elemente wie Links und Buttons müssen weiterhin normal funktionieren.
+Der Effekt soll performant mit requestAnimationFrame umgesetzt werden.
+Bitte prüfe zuerst meine bestehende WordPress-Struktur und integriere den Effekt sauber in die vorhandenen CSS- und JavaScript-Dateien. Verändere keine anderen Designelemente oder Funktionen der Website.

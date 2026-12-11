@@ -33,3 +33,28 @@
 body {
   background-color: var( --theme-color-primary);
 }
+
+@media (hover: hover) and (pointer: fine) {
+  html.has-custom-cursor,
+  html.has-custom-cursor * {
+    cursor: none !important;
+  }
+
+  .custom-cursor {
+    position: fixed;
+    z-index: 2147483647;
+    top: 0;
+    left: 0;
+    width: var(--theme-cursor-size);
+    height: auto;
+    opacity: 0;
+    pointer-events: none;
+    user-select: none;
+    will-change: transform, opacity;
+    transition: opacity 120ms ease;
+  }
+
+  .custom-cursor.is-visible {
+    opacity: 1;
+  }
+}
