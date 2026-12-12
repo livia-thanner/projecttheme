@@ -34,6 +34,11 @@ body {
   background-color: var( --theme-color-primary);
 }
 
+.section.py-5 {
+  padding-top: var(--theme-space-section-block) !important;
+  padding-bottom: var(--theme-space-section-block) !important;
+}
+
 @media (hover: hover) and (pointer: fine) {
   html.has-custom-cursor,
   html.has-custom-cursor * {

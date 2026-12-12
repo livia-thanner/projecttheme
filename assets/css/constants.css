@@ -9,6 +9,32 @@
   --theme-color-tertiary: #101110;
   --theme-color-body: #DFE597;
   --theme-cursor-size: 64px;
+  /* Base spacing scale and responsive layout roles. */
+  --theme-space-1: 0.25rem;
+  --theme-space-2: 0.5rem;
+  --theme-space-3: 0.75rem;
+  --theme-space-4: 1rem;
+  --theme-space-5: 1.25rem;
+  --theme-space-6: 1.5rem;
+  --theme-space-7: 2rem;
+  --theme-space-8: 2.5rem;
+  --theme-space-9: 3rem;
+  --theme-space-10: 4rem;
+  --theme-space-11: 5rem;
+  --theme-space-12: 6rem;
+  --theme-space-page-inline-max: 3.75rem;
+  --theme-space-page-inline: clamp(var(--theme-space-5), 4.2vw, var(--theme-space-page-inline-max));
+  --theme-space-section-block: clamp(var(--theme-space-9), 5vw, var(--theme-space-11));
+  --theme-space-section-gap: clamp(var(--theme-space-9), 6vw, var(--theme-space-11));
+  --theme-space-heading-before: 110px;
+  --theme-space-heading-after: 90px;
+  --theme-space-heading-note-gap: 20px;
+  --theme-space-component-block: clamp(var(--theme-space-6), 3vw, var(--theme-space-9));
+  --theme-space-component-inline: clamp(1.5rem, 3.8vw, 3.5rem);
+  --theme-space-content-gap: clamp(var(--theme-space-4), 2vw, var(--theme-space-7));
+  --theme-space-content-gap-wide: clamp(var(--theme-space-7), 4vw, 3.5rem);
+  --theme-space-stack-gap: clamp(var(--theme-space-3), 1.5vw, var(--theme-space-5));
+  --theme-space-stack-gap-medium: clamp(var(--theme-space-4), 2vw, var(--theme-space-6));
   --theme-content-rail-width: clamp(2rem, 10vw, 8.5rem);
   --theme-transition: all 0.3s ease-in-out;
   --theme-brand-rail-width: clamp(44px, 10vw, 11rem);
@@ -19,4 +45,13 @@
   --theme-fontheading: 'Pixeloid Sans', serif;
   --theme-body-copy-size: 19px;
 
+}
+
+@media (max-width: 767px) {
+  :root {
+    --theme-space-page-inline: var(--theme-space-5);
+    --theme-space-section-block: var(--theme-space-9);
+    --theme-space-heading-before: var(--theme-space-9);
+    --theme-space-heading-after: var(--theme-space-7);
+  }
 }

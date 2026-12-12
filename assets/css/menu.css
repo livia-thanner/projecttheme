@@ -14,7 +14,7 @@
   display: flex;
   padding: 0;
   margin: 0;
-  gap: 20px;
+  gap: var(--theme-space-5);
 }
 
 #site-navigation .main-menu-container {
@@ -54,7 +54,7 @@
   display: flex;
   padding: 0;
   margin: 0;
-  gap: 20px;
+  gap: var(--theme-space-5);
 }
 
 body.menu-overlay-open {
@@ -103,7 +103,7 @@ html:has(body.menu-overlay-open) {
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: clamp(1.25rem, 2vw, 2rem);
+    gap: clamp(var(--theme-space-5), 2vw, var(--theme-space-7));
   }
 
   #site-navigation .main-menu li {
@@ -222,12 +222,12 @@ html:has(body.menu-overlay-open) {
     pointer-events: all;
     margin-left: auto;
     align-items: center;
-    gap: 0.75rem;
+    gap: var(--theme-space-3);
     border: 0;
     background: transparent;
     color: inherit;
     cursor: pointer;
-    padding: 0.5rem;
+    padding: var(--theme-space-2);
     height: 50px;
     width: 50px;
     position: absolute;
@@ -311,15 +311,15 @@ html:has(body.menu-overlay-open) {
     min-height: calc(100% - var(--theme-subpage-banner-height));
     box-sizing: border-box;
     justify-content: center;
-    gap: 1.25rem;
+    gap: var(--theme-space-5);
     margin: var(--theme-subpage-banner-height) 0 0 var(--theme-brand-rail-width);
-    padding: 2rem 1rem;
+    padding: var(--theme-space-7) var(--theme-space-4);
     transform: none;
   }
 
   #site-navigation .main-menu li a {
     display: block;
-    padding: 0.25rem 0;
+    padding: var(--theme-space-1) 0;
     text-align: center;
     font-family: var(--theme-fontheading);
     font-size: clamp(1.35rem, 5vw, 2rem);

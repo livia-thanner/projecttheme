@@ -101,5 +101,5 @@ a:active {
 .intro-text {
   font-size: var(--theme-body-copy-size);
   line-height: 1.5;
-  margin-bottom: 2rem;
+  margin-bottom: var(--theme-space-7);
 }

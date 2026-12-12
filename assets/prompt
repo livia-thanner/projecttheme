@@ -305,3 +305,31 @@ Auf Smartphones und Touch-Geräten soll der normale Cursor-Effekt nicht benötig
 Interaktive Elemente wie Links und Buttons müssen weiterhin normal funktionieren.
 Der Effekt soll performant mit requestAnimationFrame umgesetzt werden.
 Bitte prüfe zuerst meine bestehende WordPress-Struktur und integriere den Effekt sauber in die vorhandenen CSS- und JavaScript-Dateien. Verändere keine anderen Designelemente oder Funktionen der Website.
+
+
+
+Ich möchte ein einheitliches Spacing-System (Abstandssystem) für meine gesamte WordPress-Website einführen.
+Aktuell haben meine verschiedenen Components und Sections unterschiedliche und teilweise inkonsistente Abstände. Ich möchte, dass die gesamte Website einem einheitlichen Layout- und Abstands-Konzept folgt.
+Bitte analysiere zunächst mein bestehendes Projekt und entwickle ein zentrales Spacing-System.
+Dabei gelten folgende Anforderungen:
+Einheitliche Außenabstände: Alle Sections sollen sich an denselben horizontalen Seitenabständen orientieren.
+Einheitliche vertikale Abstände: Die Abstände zwischen den einzelnen Sections sollen konsistent sein.
+Component-Abstände: Innerhalb der Components sollen Abstände zwischen Überschriften, Texten, Bildern und Buttons einer einheitlichen Logik folgen.
+Abstandshierarchie: Große Abstände zwischen Sections, mittlere Abstände innerhalb von Components und kleine Abstände zwischen zusammengehörigen Elementen.
+Responsive Design: Die Abstände sollen für Desktop, Tablet und Mobile sinnvoll angepasst werden.
+Zentrale Steuerung: Definiere CSS-Variablen für die verschiedenen Abstände, damit diese zentral angepasst werden können.
+Keine unnötigen Einzelwerte: Vermeide willkürliche Margin- und Padding-Werte innerhalb einzelner Components.
+Deine Aufgaben:
+Analysiere die Abstände zwischen den Sections und Components im Figma-Design.
+Ermittle die horizontalen und vertikalen Abstände sowie Innenabstände (Padding), Außenabstände (Margin) und Elementabstände (Gap).
+Berücksichtige die unterschiedlichen Breakpoints für Desktop, Tablet und Mobile, sofern diese in Figma vorhanden sind.
+Übertrage die Abstandsregeln konsistent auf meine bestehenden WordPress-Components.
+Erstelle ein zentrales CSS-Variablensystem für die Abstände.
+Verwende dieselben Abstandsregeln für alle Components, sofern sie im Design dieselbe Funktion haben.
+
+
+System für jede Page (in der Desktop Version): 
+Überschrift: 80px über der Überschrift und 168px unter der Überschrift Abstand. 
+
+In den Subpages bedeutet das 150px vom Banner zur Überschrift und 90px bis zum nächsten Element. Ausnahme bildet die Überschrift bei Subpage Musik: Der Hinweis unter der Headline muss mit 20px Abstand zur Headline haben und erst nach dem Hinweis zählen die 90px zum nächsten Element.
+Für die Homepage bedeutet das 150px von dem ersten Component mit grünem Hintergrund zur Überschrift und 90px bis zum nächsten Element.
