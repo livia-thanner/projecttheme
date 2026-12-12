@@ -19,7 +19,7 @@
 }
 .btn-primary:hover {
   background-color: var(--theme-color-secondary);
-color:black;
+  color: var(--theme-color-tertiary);
 }
 
 .btn-secondary {

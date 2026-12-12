@@ -67,6 +67,7 @@ body {
 }
 
 body {
+  color: var(--theme-color-tertiary);
   font-family: var(--theme-fontbody);
   font-size: var(--theme-body-copy-size);
   font-weight: 700;
