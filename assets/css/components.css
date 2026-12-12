@@ -235,14 +235,6 @@ color:black;
   content: "";
 }
 
-.headerbild__canvas::after {
-  position: absolute;
-  inset: auto 0 0 var(--theme-brand-rail-width);
-  height: clamp(5px, 1.5vw, 10px);
-  background-color: var(--theme-color-tertiary);
-  content: "";
-}
-
 .headerbild__image {
   position: absolute;
   z-index: 1;
@@ -436,7 +428,7 @@ color:black;
 }
 
 .section-1__brand {
-  margin: var(--theme-space-heading-after) 0 0;
+  margin: var(--theme-space-heading-brand-gap) 0 0;
   font-size: clamp(1.6rem, 6vw, 3.25rem);
   line-height: 1;
 }
@@ -721,7 +713,7 @@ color:black;
 .lageplan__button {
   display: inline-flex;
   align-items: center;
-  margin-top: var(--theme-space-stack-gap-medium);
+  margin-top: var(--theme-space-button-gap);
   padding: var(--theme-space-1) var(--theme-space-2);
   border: 1px solid currentColor;
   border-radius: 0.25rem;
@@ -914,7 +906,7 @@ color:black;
   min-height: 2.75rem;
   align-items: center;
   justify-content: center;
-  margin-top: clamp(1.25rem, 2vw, 1.75rem);
+  margin-top: var(--theme-space-button-gap);
   box-sizing: border-box;
   padding: 0.35rem 1rem;
   border: 1px solid currentColor;
@@ -1058,6 +1050,10 @@ color:black;
 .sponsoren__content {
   box-sizing: border-box;
   padding: clamp(1rem, 2vw, 1.5rem) var(--theme-space-page-inline) clamp(2rem, 4vw, 3rem);
+}
+
+.adresse + .sponsoren .sponsoren__content {
+  padding-top: calc(clamp(1rem, 2vw, 1.5rem) + var(--theme-space-2));
 }
 
 .sponsoren__headline {
@@ -1347,7 +1343,7 @@ color:black;
   display: flex;
   align-items: center;
   gap: var(--theme-space-3);
-  margin-top: clamp(1.25rem, 2.5vw, 2rem);
+  margin-top: var(--theme-space-button-gap);
 }
 
 .tickets__icon {
@@ -1402,4 +1398,9 @@ color:black;
   .tickets__purchase {
     margin-top: var(--theme-space-9);
   }
+}
+
+.kontaktanfrage + .illustration .illustration__content {
+  min-height: clamp(18rem, 31vw, 27rem);
+  padding-block: 0;
 }

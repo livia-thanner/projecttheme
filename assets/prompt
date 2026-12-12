@@ -333,3 +333,6 @@ System für jede Page (in der Desktop Version):
 
 In den Subpages bedeutet das 150px vom Banner zur Überschrift und 90px bis zum nächsten Element. Ausnahme bildet die Überschrift bei Subpage Musik: Der Hinweis unter der Headline muss mit 20px Abstand zur Headline haben und erst nach dem Hinweis zählen die 90px zum nächsten Element.
 Für die Homepage bedeutet das 150px von dem ersten Component mit grünem Hintergrund zur Überschrift und 90px bis zum nächsten Element.
+
+
+Lass alles so wie es ist und nenne nur folgende Kleinigkeiten: Bei Subpage Musik mach bisschen weniger Abstand zwischen Kontaktanfarge Text und Button Text und passe Abstand bei allen Elementen mit Buttons auf allen pages an. Mach zudem den Weißraum in Illustration unter Subpage Musik geringer, aber ändere die Illustration selber nicht. Bei Subpage Kontakt mach den Abstand zwischen Component Adresse und SPonsoren minimal größer. Lasse immer und bei allen pages gleich viel Abstand vom letzten Element bis zum Footer über.Bei der Homepage mach bitte 20px Abstand zwischen Headline und Brandprefix/Brandsuffix.Entferne zudem den schwarzen Spalt zwischen Headerbild und Wir sind Drauton Überschrift.

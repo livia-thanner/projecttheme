@@ -15,8 +15,13 @@
   --body-rail-width: var(--theme-content-rail-width);
   min-height: 100vh;
   padding-right: var(--body-rail-width);
+  padding-bottom: 0;
   position: relative;
   isolation: isolate;
+}
+
+body.page:not(.home):not(.front-page) #content {
+  padding-bottom: var(--theme-space-footer-gap);
 }
 
 #content::after {

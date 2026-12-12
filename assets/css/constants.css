@@ -29,6 +29,9 @@
   --theme-space-heading-before: 110px;
   --theme-space-heading-after: 90px;
   --theme-space-heading-note-gap: 20px;
+  --theme-space-heading-brand-gap: 20px;
+  --theme-space-footer-gap: calc(var(--theme-space-heading-after) - 20px);
+  --theme-space-button-gap: var(--theme-space-4);
   --theme-space-component-block: clamp(var(--theme-space-6), 3vw, var(--theme-space-9));
   --theme-space-component-inline: clamp(1.5rem, 3.8vw, 3.5rem);
   --theme-space-content-gap: clamp(var(--theme-space-4), 2vw, var(--theme-space-7));
