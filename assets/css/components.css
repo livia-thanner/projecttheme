@@ -3,6 +3,21 @@
  */
 .intro-image {
   display: block;
+  z-index: 1;
+}
+
+body.home .headerbild__canvas {
+  overflow: visible;
+}
+
+body.home .headerbild__image {
+  bottom: clamp(-7rem, -8vw, -3rem);
+}
+
+body.home .headerbild + .section_1 {
+  position: relative;
+  z-index: 2;
+  background-color: transparent;
 }
 
 /*** Button ***/
@@ -422,7 +437,7 @@
 .section-1__headline {
   margin: 0;
   font-family: 'Pixeloid Sans', var(--theme-fontheading), sans-serif;
-  font-size: clamp(2.75rem, 13vw, 8rem);
+  font-size: clamp(2.75rem, 13vw, 170px);
   font-weight: 800;
   line-height: 0.95;
 }
