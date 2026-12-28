@@ -1618,3 +1618,11 @@ body.home .headerbild + .section_1 {
     overflow-wrap: anywhere;
   }
 }
+
+/*** Am Handy kein schwarzer Balken rechts neben dem Inhalt (der linke bei Header, Footer usw. bleibt) ***/
+
+@media (max-width: 766px) {
+  #content {
+    --body-rail-width: 0px;
+  }
+}

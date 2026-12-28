@@ -70,8 +70,15 @@ header {
 }
 
 @media (max-width: 766px) {
-  .subpage-banner {
-    margin-top: var(--theme-header-height);
+  /* Bleibt beim Scrollen oben, liegt aber im Seitenfluss: So schließt der schwarze Balken
+     immer direkt an, auch wenn eingeloggt die WordPress-Leiste sichtbar ist. */
+  .site-header {
+    position: sticky;
+  }
+
+  /* Homepage: Headerbild beginnt weiterhin hinter dem Header. */
+  body.home .site-header {
+    margin-bottom: calc(0px - var(--theme-header-height));
   }
 }
 
@@ -102,5 +109,12 @@ header {
   .site-logo {
     width: 76px;
     max-width: 76px;
+  }
+}
+
+/* In diesem Bereich bleibt die WordPress-Leiste beim Scrollen stehen, der Header klebt darunter. */
+@media (min-width: 601px) and (max-width: 766px) {
+  .site-header {
+    top: var(--wp-admin--admin-bar--height, 0px);
   }
 }

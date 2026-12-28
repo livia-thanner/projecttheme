@@ -345,4 +345,12 @@ html:has(body.menu-overlay-open) {
   #site-navigation .main-menu-container::before {
     top: 0;
   }
+
+  /* Menü hängt direkt am Header, egal wo dieser gerade steht. */
+  #site-navigation .main-menu-container {
+    position: absolute;
+    top: 100%;
+    height: calc(100vh - var(--theme-header-height) - var(--wp-admin--admin-bar--height, 0px));
+    height: calc(100dvh - var(--theme-header-height));
+  }
 }
