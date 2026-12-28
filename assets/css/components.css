@@ -1294,6 +1294,51 @@ body.home .headerbild + .section_1 {
   padding: 60px clamp(1.5rem, 3vw, 2.75rem);
   overflow: hidden;
   background: linear-gradient(135deg, #dedfd3 0%, #e3e7ae 48%, #dfe88e 100%);
+  /* Ausgestanzter Halbkreis rechts: bleibt auch beim Hovern in der Hintergrundfarbe der Seite. */
+  -webkit-mask-image: radial-gradient(circle at 100% 50%, transparent 1rem, #000 calc(1rem + 0.5px));
+  mask-image: radial-gradient(circle at 100% 50%, transparent 1rem, #000 calc(1rem + 0.5px));
+  transition: color 0.3s ease-in-out;
+}
+
+/* Invertierte Ansicht beim Hovern: Schwarz und Grau aus dem Farbschema. */
+.tickets__card::before {
+  position: absolute;
+  inset: 0;
+  /* Sanft ansteigende Zwischenstufen über die ganze Diagonale; in der Mitte dunkel genug für die helle Schrift. */
+  background: linear-gradient(
+    var(--ticket-hover-angle, 135deg),
+    var(--theme-color-tertiary) 0%,
+    color-mix(in srgb, var(--theme-color-secondary) 1%, var(--theme-color-tertiary)) 12.5%,
+    color-mix(in srgb, var(--theme-color-secondary) 5%, var(--theme-color-tertiary)) 25%,
+    color-mix(in srgb, var(--theme-color-secondary) 12%, var(--theme-color-tertiary)) 37.5%,
+    color-mix(in srgb, var(--theme-color-secondary) 22%, var(--theme-color-tertiary)) 50%,
+    color-mix(in srgb, var(--theme-color-secondary) 36%, var(--theme-color-tertiary)) 62.5%,
+    color-mix(in srgb, var(--theme-color-secondary) 53%, var(--theme-color-tertiary)) 75%,
+    color-mix(in srgb, var(--theme-color-secondary) 75%, var(--theme-color-tertiary)) 87.5%,
+    var(--theme-color-secondary) 100%
+  );
+  content: "";
+  opacity: 0;
+  transition: opacity 0.3s ease-in-out;
+}
+
+.tickets__card:nth-child(even)::before {
+  --ticket-hover-angle: 315deg;
+}
+
+@media (hover: hover) {
+  .tickets__card:hover {
+    color: var(--theme-color-secondary);
+  }
+
+  .tickets__card:hover::before {
+    opacity: 1;
+  }
+
+  /* Custom-Cursor: hell mit dunkler Kontur, damit er auf Schwarz und Grau sichtbar bleibt. */
+  body:has(.tickets__card:hover) .custom-cursor {
+    filter: invert(1) drop-shadow(0 0 1px var(--theme-color-tertiary)) drop-shadow(0 0 1px var(--theme-color-tertiary));
+  }
 }
 
 .tickets__card:nth-child(even) {
@@ -1308,18 +1353,6 @@ body.home .headerbild + .section_1 {
   flex-direction: column;
   align-items: center;
   transform: translate(-50%, -50%);
-}
-
-.tickets__card::after {
-  position: absolute;
-  top: 50%;
-  right: -1rem;
-  width: 2rem;
-  height: 2rem;
-  border-radius: 50%;
-  background-color: #fff;
-  content: "";
-  transform: translateY(-50%);
 }
 
 .tickets__price {
