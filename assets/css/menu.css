@@ -366,17 +366,23 @@ html:has(body.menu-overlay-open) {
 }
 
 @media (min-width: 768px) {
-  .menu-toggle {
-    margin-right: -2px;
-  }
-
   .menu-toggle-icon {
     width: 38px;
   }
 
+  /* Am Desktop etwas größer und dicker als am Handy */
   .menu-toggle-icon span {
-    left: 3px;
-    width: 32px;
+    left: 1px;
+    width: 36px;
+    height: 3px;
+  }
+
+  .menu-toggle-icon span:first-child {
+    transform: translateY(-10px);
+  }
+
+  .menu-toggle-icon span:nth-child(3) {
+    transform: translateY(10px);
   }
 }
 
