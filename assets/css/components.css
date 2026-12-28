@@ -1470,3 +1470,19 @@ body.home .headerbild + .section_1 {
   min-height: clamp(18rem, 31vw, 27rem);
   padding-block: 0;
 }
+
+/* Musik: weniger Weißraum – Illustration rückt an die Kontaktanfrage heran. */
+.kontaktanfrage + .illustration {
+  margin-top: calc(0px - var(--theme-space-component-block));
+}
+
+/* Am Desktop beginnt sie rechts neben Text und Button (8rem = Höhe von drei Textzeilen plus Button).
+   --illustration-blank-top gleicht den leeren Rand oben im Bild aus, damit die Zeichnung auf Höhe der ersten Zeile beginnt. */
+@media (min-width: 1100px) {
+  .kontaktanfrage + .illustration {
+    --illustration-blank-top: calc(min(1.6vw, 1.39rem) - 4px);
+    margin-top: calc(-8rem - var(--theme-space-component-block) - var(--illustration-blank-top));
+    background-color: transparent;
+    pointer-events: none;
+  }
+}
