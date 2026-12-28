@@ -10,6 +10,16 @@ body.home .headerbild__canvas {
   overflow: visible;
 }
 
+/* Header + Headerbild füllen am Desktop mindestens die ganze Bildschirmhöhe (abzüglich Admin-Leiste). */
+@media (min-width: 767px) {
+  body.home .headerbild__canvas {
+    min-height: max(
+      clamp(16rem, 60vw, 42rem),
+      calc(100vh - var(--theme-header-height) - var(--wp-admin--admin-bar--height, 0px))
+    );
+  }
+}
+
 body.home .headerbild__image {
   bottom: clamp(-7rem, -8vw, -3rem);
 }
