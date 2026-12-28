@@ -1099,10 +1099,12 @@ body.home .headerbild + .section_1 {
 .sponsoren__photo-frame {
   width: min(100%, 75vw, 68rem);
   aspect-ratio: 16 / 9;
-  margin: clamp(1.25rem, 3vw, 2rem) auto 0;
+  margin: clamp(1.25rem, 3vw, 2rem) 0 0;
 }
 
 .sponsoren__photo {
+  /* Gleicht den leeren Rand links im Logo-Bild aus (26 von 938 px). Bei neuem Bild anpassen. */
+  transform: translateX(-2.77%);
   display: block;
   width: 100%;
   height: 100%;
@@ -1274,14 +1276,15 @@ body.home .headerbild + .section_1 {
 
 .tickets__cards {
   display: flex;
-  justify-content: space-between;
-  margin-inline: calc(var(--theme-space-page-inline-max) - var(--theme-space-page-inline));
+  justify-content: flex-start;
+  gap: 40px;
 }
 
 .tickets__card {
   position: relative;
   display: flex;
   width: 530px;
+  max-width: 100%;
   height: 569px;
   flex: 0 1 530px;
   flex-direction: column;
@@ -1421,9 +1424,8 @@ body.home .headerbild + .section_1 {
 
   .tickets__cards {
     flex-direction: column;
-    align-items: center;
+    align-items: flex-start;
     gap: var(--theme-space-6);
-    margin-inline: calc(var(--theme-space-page-inline-max) - var(--theme-space-page-inline));
   }
 
   .tickets__purchase {
