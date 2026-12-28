@@ -122,6 +122,12 @@ body.home .headerbild + .section_1 {
   scroll-snap-stop: always;
 }
 
+@media (min-width: 767px) {
+  .section-3__slide {
+    flex-basis: min(785px, 66%);
+  }
+}
+
 .section-3__image {
   display: block;
   width: 100%;
