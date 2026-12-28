@@ -1049,6 +1049,8 @@ body.home .headerbild + .section_1 {
 }
 
 .adresse__email {
+  /* Mindesthöhe für Touch-Ziele */
+  min-height: 24px;
   color: inherit;
   text-decoration: none;
   text-transform: uppercase;
