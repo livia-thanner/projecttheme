@@ -24,6 +24,13 @@ body.home .headerbild__image {
   bottom: clamp(-7rem, -8vw, -3rem);
 }
 
+/* Am Handy etwas kleiner, damit der fixierte Header die Kopfhörer nicht anschneidet. */
+@media (max-width: 766px) {
+  body.home .headerbild__image {
+    height: 80%;
+  }
+}
+
 body.home .headerbild + .section_1 {
   position: relative;
   z-index: 2;
@@ -429,7 +436,7 @@ body.home .headerbild + .section_1 {
   font-size: clamp(1rem, 2.6vw, 3rem);
 }
 
-@media (max-width: 479.98px) {
+@media (max-width: 766px) {
   .section-2 {
     grid-template-columns: 1fr;
     gap: var(--theme-space-7);
@@ -905,8 +912,8 @@ body.home .headerbild + .section_1 {
 
 @media (max-width: 767px) {
   .bilder-trio__gallery {
-    grid-template-columns: minmax(0, 376px);
-    justify-content: center;
+    grid-template-columns: min(80%, 300px);
+    justify-content: start;
   }
 }
 
@@ -1226,7 +1233,8 @@ body.home .headerbild + .section_1 {
 @media (max-width: 767px) {
   .illustration__content {
     min-height: 22rem;
-    justify-content: center;
+    justify-content: flex-end;
+    padding-inline: var(--theme-space-page-inline);
   }
 
   .illustration__image {
@@ -1461,6 +1469,14 @@ body.home .headerbild + .section_1 {
     gap: var(--theme-space-6);
   }
 
+  /* Kleinere Tickets im gleichen Format wie am Desktop (530 x 569), Schrift bleibt gleich */
+  .tickets__card {
+    width: 280px;
+    height: auto;
+    flex: 0 0 auto;
+    aspect-ratio: 530 / 569;
+  }
+
   .tickets__purchase {
     margin-top: var(--theme-space-9);
   }
@@ -1476,6 +1492,13 @@ body.home .headerbild + .section_1 {
   margin-top: calc(0px - var(--theme-space-component-block));
 }
 
+/* Am Handy rechtsbündig: gleicht den leeren Rand rechts im Bild aus (4,8 % der Bildbreite). */
+@media (max-width: 767px) {
+  .kontaktanfrage + .illustration .illustration__image {
+    transform: translateX(4.8%);
+  }
+}
+
 /* Am Desktop beginnt sie rechts neben Text und Button (8rem = Höhe von drei Textzeilen plus Button).
    --illustration-blank-top gleicht den leeren Rand oben im Bild aus, damit die Zeichnung auf Höhe der ersten Zeile beginnt. */
 @media (min-width: 1100px) {
@@ -1484,5 +1507,114 @@ body.home .headerbild + .section_1 {
     margin-top: calc(-8rem - var(--theme-space-component-block) - var(--illustration-blank-top));
     background-color: transparent;
     pointer-events: none;
+  }
+}
+
+/*** Schriftgrößen am Handy: gleiche Hierarchie wie am Desktop ***/
+
+@media (max-width: 766px) {
+  /* Seitentitel */
+  .musik__headline,
+  .info__headline,
+  .tickets__headline,
+  .kontakt-uberschrift__headline {
+    font-size: clamp(2.75rem, 15.6vw, 6.25rem);
+  }
+
+  .section-1__brand {
+    font-size: clamp(1.875rem, 8.5vw, 3.25rem);
+  }
+
+  /* Headlines */
+  .section-2__headline,
+  .section-2__secondary-headline,
+  .section_4 .footer-module-social-title,
+  .sponsoren__headline {
+    font-size: clamp(1.375rem, 6.8vw, 2.25rem);
+  }
+
+  /* Kleine Headlines */
+  .section-3__heading,
+  .section-3__closing,
+  .platzfueller__message {
+    font-size: 1.25rem;
+  }
+
+  /* Lauftext */
+  .section-2__eyebrow,
+  .tickets__name,
+  .tickets__details {
+    font-size: var(--theme-body-copy-size);
+  }
+}
+
+/*** Abstände am Handy: 48px zwischen Abschnitten und zu farbigen Bereichen, 16px von Headline zu Text ***/
+
+@media (max-width: 766px) {
+  /* Homepage */
+  .section-2 {
+    padding-bottom: var(--theme-space-section-block);
+  }
+
+  .section-2__secondary-headline {
+    margin-top: var(--theme-space-7);
+  }
+
+  .section_3 + .section_4.py-5 {
+    padding-top: 0 !important;
+  }
+
+  .danksagung__content {
+    padding-top: var(--theme-space-section-block);
+    padding-inline: var(--theme-space-page-inline);
+  }
+
+  /* Unterseiten */
+  .wer-sind-wir__content,
+  .camping__content,
+  .anreise__content,
+  .sponsoren__content,
+  .adresse + .sponsoren .sponsoren__content {
+    padding-block: var(--theme-space-component-block);
+  }
+
+  .adresse__content {
+    padding: var(--theme-space-component-block) var(--theme-space-page-inline);
+  }
+
+  .tickets__content {
+    padding-bottom: var(--theme-space-component-block);
+  }
+
+  .anreise__description > :last-child {
+    margin-bottom: 0;
+  }
+
+  .anreise:has(+ .platzfueller) .anreise__content {
+    padding-bottom: var(--theme-space-section-block);
+  }
+
+  .platzfueller + .lageplan .lageplan__content {
+    padding-top: var(--theme-space-section-block);
+  }
+
+  .platzfueller__content {
+    padding: var(--theme-space-component-block) var(--theme-space-page-inline);
+  }
+
+  .camping__content,
+  .anreise__content,
+  .barrierefreiheit__content {
+    gap: var(--theme-space-4);
+  }
+
+  .wer-sind-wir__headline,
+  .lageplan__headline {
+    margin-bottom: var(--theme-space-4);
+  }
+
+  /* Lange Internetadressen umbrechen statt abschneiden */
+  .wer-sind-wir__description {
+    overflow-wrap: anywhere;
   }
 }

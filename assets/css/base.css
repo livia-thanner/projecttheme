@@ -28,6 +28,13 @@ body.page:not(.home):not(.front-page) #content {
   padding-bottom: var(--theme-space-footer-gap);
 }
 
+/* Am Handy kein schwarzer Balken seitlich am Inhalt */
+@media (max-width: 766px) {
+  #content {
+    --body-rail-width: 0px;
+  }
+}
+
 #content::after {
   position: absolute;
   z-index: 9999;

@@ -58,3 +58,15 @@
     --theme-space-heading-after: var(--theme-space-7);
   }
 }
+
+/* Kompakter Header und Lauftextgröße am Handy */
+@media (max-width: 766px) {
+  :root {
+    --theme-header-height: 84px;
+    --theme-subpage-banner-height: 48px;
+    --theme-body-copy-size: 17px;
+    /* Je 24px oben und unten pro Modul ergeben überall 48px Abstand. */
+    --theme-space-component-block: var(--theme-space-6);
+    --theme-space-footer-gap: var(--theme-space-6);
+  }
+}

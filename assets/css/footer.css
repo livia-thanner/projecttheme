@@ -417,3 +417,20 @@ footer .footer-design {
     margin-top: auto;
   }
 }
+/* Am Handy gut lesbar: größere Schrift, Einträge untereinander statt mitten im Wort umgebrochen */
+@media (max-width: 766px) {
+  .footer-design-meta {
+    flex-flow: column nowrap;
+    align-items: flex-start;
+    justify-content: center;
+    gap: var(--theme-space-1);
+    font-size: 0.75rem;
+    text-align: left;
+  }
+
+  .footer-design-tagline,
+  .footer-design-meta p,
+  .footer-design-meta a {
+    flex: 0 0 auto;
+  }
+}

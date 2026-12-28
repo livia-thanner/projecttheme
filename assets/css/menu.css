@@ -339,3 +339,10 @@ html:has(body.menu-overlay-open) {
     outline-offset: 4px;
   }
 }
+
+@media (max-width: 766px) {
+  /* Schwarzer Balken im offenen Menü schließt direkt an den Header an, wie auf den Unterseiten. */
+  #site-navigation .main-menu-container::before {
+    top: 0;
+  }
+}

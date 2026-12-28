@@ -93,3 +93,14 @@ header {
     max-width: 112px;
   }
 }
+
+@media (max-width: 766px) {
+  .site-branding > a {
+    left: calc(100% + var(--theme-space-5));
+  }
+
+  .site-logo {
+    width: 76px;
+    max-width: 76px;
+  }
+}
