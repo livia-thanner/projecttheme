@@ -2,9 +2,13 @@
  * Base
  */
 *,
-*:hover,
-*:focus {
+*:hover {
   outline: 0;
+}
+
+:focus-visible {
+  outline: 3px solid #000;
+  outline-offset: 3px;
 }
 
 .transition {
