@@ -1340,7 +1340,23 @@ body.home .headerbild + .section_1 {
   --ticket-hover-angle: 315deg;
 }
 
-@media (hover: hover) {
+/* Handy und Touch-Geräte: Antippen schaltet um (assets/js/tickets.js) */
+.tickets__card.is-inverted {
+  color: var(--theme-color-secondary);
+}
+
+.tickets__card.is-inverted::before {
+  opacity: 1;
+}
+
+@media (max-width: 766px), (hover: none) {
+  .tickets__card {
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+@media (hover: hover) and (min-width: 767px) {
   .tickets__card:hover {
     color: var(--theme-color-secondary);
   }
@@ -1353,6 +1369,11 @@ body.home .headerbild + .section_1 {
   body:has(.tickets__card:hover) .custom-cursor {
     filter: invert(1) drop-shadow(0 0 1px var(--theme-color-tertiary)) drop-shadow(0 0 1px var(--theme-color-tertiary));
   }
+}
+
+/* Dasselbe im schmalen Browserfenster mit Maus */
+body:has(.tickets__card.is-inverted:hover) .custom-cursor {
+  filter: invert(1) drop-shadow(0 0 1px var(--theme-color-tertiary)) drop-shadow(0 0 1px var(--theme-color-tertiary));
 }
 
 .tickets__card:nth-child(even) {
