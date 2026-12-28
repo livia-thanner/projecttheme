@@ -24,10 +24,14 @@ body.home .headerbild__image {
   bottom: clamp(-7rem, -8vw, -3rem);
 }
 
-/* Am Handy etwas kleiner, damit der fixierte Header die Kopfhörer nicht anschneidet. */
+/* Am Handy: Höhe so gewählt, dass der Header die Kopfhörer nicht anschneidet. */
 @media (max-width: 766px) {
+  body.home .headerbild__canvas {
+    min-height: clamp(21.5rem, 80vw, 32rem);
+  }
+
   body.home .headerbild__image {
-    height: 80%;
+    height: 78%;
   }
 }
 
