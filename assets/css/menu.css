@@ -379,3 +379,11 @@ html:has(body.menu-overlay-open) {
     width: 32px;
   }
 }
+
+/* Am Handy: Menüpunkte senkrecht in der Mitte des ganzen Bildschirms, seitlich mittig im grünen Bereich.
+   Unten kommt so viel Abstand dazu, wie oben Header und schwarzer Balken einnehmen. */
+@media (max-width: 766px) and (min-height: 500px) {
+  #site-navigation .main-menu {
+    padding-bottom: calc(var(--theme-space-7) + var(--theme-header-height) + var(--theme-subpage-banner-height));
+  }
+}
