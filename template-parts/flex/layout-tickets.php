@@ -20,10 +20,10 @@ $purchase_button_label = get_sub_field('purchase_button_label') ?: 'Tickets kauf
 $purchase_url = esc_url((string) get_sub_field('purchase_url'));
 ?>
 <div class="tickets__content">
-  <h2 class="tickets__headline"><?php echo esc_html($headline); ?></h2>
+  <h1 class="tickets__headline"><?php echo esc_html($headline); ?></h1>
 
   <div class="tickets__overview">
-    <h3 class="tickets__section-title"><?php echo esc_html($overview_title); ?></h3>
+    <h2 class="tickets__section-title"><?php echo esc_html($overview_title); ?></h2>
     <div class="tickets__cards">
       <?php foreach ($tickets as $ticket) :
         $price = trim((string) ($ticket['price'] ?? ''));
@@ -39,7 +39,7 @@ $purchase_url = esc_url((string) get_sub_field('purchase_url'));
               <p class="tickets__price"><?php echo esc_html($price); ?></p>
             <?php endif; ?>
             <?php if ($name !== '') : ?>
-              <h4 class="tickets__name"><?php echo esc_html($name); ?></h4>
+              <h3 class="tickets__name"><?php echo esc_html($name); ?></h3>
             <?php endif; ?>
           </div>
           <?php if ($details !== '') : ?>
@@ -51,7 +51,7 @@ $purchase_url = esc_url((string) get_sub_field('purchase_url'));
   </div>
 
   <div class="tickets__purchase">
-    <h3 class="tickets__section-title"><?php echo esc_html($purchase_title); ?></h3>
+    <h2 class="tickets__section-title"><?php echo esc_html($purchase_title); ?></h2>
     <div class="tickets__purchase-details">
       <p class="tickets__description"><?php echo esc_html($purchase_description); ?></p>
       <div class="tickets__cta">
