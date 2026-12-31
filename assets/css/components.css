@@ -470,8 +470,11 @@ body.home .headerbild + .section_1 {
 }
 
 .section-1__brand {
+ display: block;                      
   margin: var(--theme-space-heading-brand-gap) 0 0;
+  font-family: var(--theme-fontbody);   
   font-size: clamp(1.6rem, 6vw, 3.25rem);
+  font-weight: 700; 
   line-height: 1;
 }
 
