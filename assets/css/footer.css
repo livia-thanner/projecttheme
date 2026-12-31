@@ -54,7 +54,7 @@ footer .footer-design {
   text-align: center;
   color: var(--theme-color-tertiary);
   font-family: var(--theme-fontbody);
-  font-size: 14px;
+  font-size: 0.875rem;
   font-weight: 800;
   text-transform: uppercase;
 }
@@ -357,7 +357,7 @@ footer .footer-design {
     height: 213px;
     gap: var(--theme-space-3) var(--theme-space-4);
     padding: var(--theme-space-6) var(--theme-space-page-inline);
-    font-size: 13px;
+    font-size: 0.8125rem;
   }
 
   .footer-design-tagline {
@@ -424,7 +424,7 @@ footer .footer-design {
     align-items: flex-start;
     justify-content: center;
     gap: var(--theme-space-1);
-    font-size: 13px;
+    font-size: 0.8125rem;
     text-align: left;
   }
 
